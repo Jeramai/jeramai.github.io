@@ -3,6 +3,16 @@ import Project from '@/types/project';
 // Sample Projects Data
 const projects: Project[] = [
   {
+    title: 'Lifted',
+    category: 'AI and vision',
+    description:
+      'A background remover that runs entirely in the browser. The RMBG-1.4 segmentation model runs on WebGPU, or on multi-threaded WebAssembly where a service worker makes the page cross-origin isolated, so the photo never leaves the device. Bulk mode cuts out up to 100 images on a small worker pool and packs them in one ZIP, and the model loads on hover and is released when idle.',
+    image: '/projects/lifted.webp',
+    tags: ['Transformers.js', 'ONNX Runtime', 'WebGPU', 'Next.js', 'Web Workers'],
+    demo: 'https://jeramai.github.io/lifted/',
+    github: 'https://github.com/Jeramai/lifted'
+  },
+  {
     title: 'Unraster',
     category: 'Open source',
     description:
