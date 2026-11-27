@@ -3,6 +3,16 @@ import Project from '@/types/project';
 // Sample Projects Data
 const projects: Project[] = [
   {
+    title: 'Pumped',
+    category: 'AI and vision',
+    description:
+      'An image upscaler that runs entirely in the browser. Real-ESRGAN runs on WebGPU, or on multi-threaded WebAssembly where a service worker makes the page cross-origin isolated, and works through the image in overlapping tiles so memory stays flat. Small images come back 4x larger and larger ones 2x, transparent PNGs keep their alpha, and the photo never leaves the device.',
+    image: '/projects/pumped.webp',
+    tags: ['ONNX Runtime', 'WebGPU', 'WebAssembly', 'Next.js', 'Web Workers'],
+    demo: 'https://jeramai.github.io/pumped/',
+    github: 'https://github.com/Jeramai/pumped'
+  },
+  {
     title: 'Lifted',
     category: 'AI and vision',
     description:
