@@ -3,6 +3,16 @@ import Project from '@/types/project';
 // Sample Projects Data
 const projects: Project[] = [
   {
+    title: 'Unraster',
+    category: 'Open source',
+    description:
+      'A raster-to-vector converter that runs entirely in the browser. A tracing engine written in Rust and compiled to WebAssembly turns a PNG, JPEG or WebP into SVG, PDF, EPS or DXF inside a Web Worker, so the image never leaves the device. A comparison slider shows the original and the vector side by side, and a Pro pass unlocks large images and the CAD formats.',
+    image: '/projects/unraster.webp',
+    tags: ['Rust', 'WebAssembly', 'Next.js', 'TypeScript', 'Web Workers'],
+    demo: 'https://unraster.app',
+    github: 'https://github.com/Jeramai/unraster'
+  },
+  {
     title: 'Ditto',
     category: 'Game',
     description:
