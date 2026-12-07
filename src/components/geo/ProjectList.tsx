@@ -1,10 +1,10 @@
-import projects from '@/lib/projects';
+import type Project from '@/types/project';
 import Image from 'next/image';
 
-export default function ProjectList() {
+export default function ProjectList({ items, showCategory = true }: { items: Project[]; showCategory?: boolean }) {
   return (
     <div className='grid gap-3.5'>
-      {projects.map((p) => (
+      {items.map((p) => (
         <article key={p.title} className='edge-thin grid gap-3.5 bg-panel-2 p-3 sm:grid-cols-[148px_minmax(0,1fr)]'>
           <div className='relative h-24 w-full'>
             <Image src={p.image} alt='' fill sizes='148px' className='edge-thin object-cover' />
@@ -20,7 +20,7 @@ export default function ProjectList() {
 
           <div className='min-w-0'>
             <h3 className='m-0 mb-0.5 font-display text-[1.05rem] tracking-wide text-accent'>{p.title}</h3>
-            <p className='m-0 mb-2 text-xs uppercase text-ink-dim'>{p.category}</p>
+            {showCategory ? <p className='m-0 mb-2 text-xs uppercase text-ink-dim'>{p.category}</p> : null}
             <p className='m-0 mb-2 text-sm'>{p.description}</p>
 
             <div className='mb-2 flex flex-wrap gap-1.5'>

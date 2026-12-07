@@ -8,6 +8,7 @@ const LINKS = [
   { href: '#about', label: 'About Me', dot: '#2080ff' },
   { href: '#skills', label: 'What I Am Good At', dot: '#ffd020' },
   { href: '#projects', label: 'My Projects', dot: '#20c040' },
+  { href: '#games', label: 'My Games', dot: '#c040ff' },
   { href: 'mailto:jeramai.work@gmail.com', label: 'E-Mail Me', dot: '#ff8020' }
 ];
 
@@ -20,7 +21,8 @@ const COOL_LINKS = [
   { href: 'https://jeramai.github.io/ditto/', label: 'Ditto' },
   { href: 'https://unraster.app', label: 'Unraster' },
   { href: 'https://jeramai.github.io/lifted/', label: 'Lifted' },
-  { href: 'https://jeramai.github.io/pumped/', label: 'Pumped' }
+  { href: 'https://jeramai.github.io/pumped/', label: 'Pumped' },
+  { href: 'https://jeramai.github.io/hex-gambit/', label: 'Hex Gambit' }
 ];
 
 export default function Rail() {

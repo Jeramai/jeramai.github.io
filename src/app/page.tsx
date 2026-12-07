@@ -4,6 +4,7 @@ import Panel from '@/components/geo/Panel';
 import ProjectList from '@/components/geo/ProjectList';
 import Rail from '@/components/geo/Rail';
 import Skills from '@/components/geo/Skills';
+import { games, work } from '@/lib/projects';
 
 const YEARS = new Date().getFullYear() - 2013;
 
@@ -89,7 +90,11 @@ export default function Home() {
             </Panel>
 
             <Panel id='projects' title='My Projects'>
-              <ProjectList />
+              <ProjectList items={work} />
+            </Panel>
+
+            <Panel id='games' title='My Games'>
+              <ProjectList items={games} showCategory={false} />
             </Panel>
           </main>
         </div>

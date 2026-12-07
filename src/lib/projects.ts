@@ -3,6 +3,16 @@ import Project from '@/types/project';
 // Sample Projects Data
 const projects: Project[] = [
   {
+    title: 'Hex Gambit',
+    category: 'Game',
+    description:
+      'Roguelike tactics on a hexagonal chess board. You drop pieces from a hand of cards, take the enemy king before your moves run out, and spend your score on relics and new pieces between rounds. A hex chess rules engine handles check and checkmate, 1v1 duels run on a Cloudflare Worker that replays the same rules to check every move, and on a phone the camera zooms, pans and leads the piece you drag.',
+    image: '/projects/hex-gambit.webp',
+    tags: ['TypeScript', 'Three.js', 'Vite', 'Cloudflare Workers', 'PWA'],
+    demo: 'https://jeramai.github.io/hex-gambit/',
+    github: 'https://github.com/Jeramai/hex-gambit'
+  },
+  {
     title: 'Pumped',
     category: 'AI and vision',
     description:
@@ -164,5 +174,8 @@ const projects: Project[] = [
   // Out of view Indicator
   // Foodwheel
 ];
+
+export const games = projects.filter((p) => p.category === 'Game');
+export const work = projects.filter((p) => p.category !== 'Game');
 
 export default projects;
