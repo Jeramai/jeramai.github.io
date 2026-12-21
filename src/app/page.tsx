@@ -6,7 +6,8 @@ import Rail from '@/components/geo/Rail';
 import Skills from '@/components/geo/Skills';
 import { games, work } from '@/lib/projects';
 
-const YEARS = new Date().getFullYear() - 2013;
+const YEAR = new Date().getFullYear();
+const YEARS = YEAR - 2013;
 
 const FACTS: [string, string][] = [
   ['Name', 'Jeramai Faber'],
@@ -100,7 +101,7 @@ export default function Home() {
         </div>
 
         <footer className='mt-4 border-t-2 border-edge pt-3 text-center text-[0.82rem] text-ink-dim'>
-          <p className='my-1'>&copy; {new Date().getFullYear()} Jeramai Faber. All rights reserved.</p>
+          <p className='my-1'>&copy; {YEAR} Jeramai Faber. All rights reserved.</p>
           <p className='my-1'>This page has been under construction since 2013.</p>
         </footer>
       </div>
