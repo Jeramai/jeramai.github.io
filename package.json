@@ -11,7 +11,8 @@
     "start": "next start",
     "lint": "oxlint",
     "format": "bun fmt",
-    "format:check": "bun fmt --check"
+    "format:check": "bun fmt --check",
+    "typecheck": "bun check"
   },
   "dependencies": {
     "next": "^16.3.4",
