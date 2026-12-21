@@ -9,7 +9,7 @@
     "build": "next build",
     "postbuild": "node tools/inline-css.mjs && node tools/stamp-source.mjs",
     "start": "next start",
-    "lint": "oxlint",
+    "lint": "bun lint",
     "format": "bun fmt",
     "format:check": "bun fmt --check",
     "typecheck": "bun check"
@@ -24,7 +24,6 @@
     "@types/node": "^26.4.1",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.5",
-    "oxlint": "^1.81.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.3"
   },
